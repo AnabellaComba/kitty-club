@@ -1,41 +1,58 @@
 export const productos = [
   {
     id: 'bag',
-    nombre: 'Mini bolso Hello Kitty',
+    nombre: 'Bolso Hello Kitty',
     categoria: 'Bolsos',
     precio: 18900,
     imagen: 'imagenes/BolsoHK.avif',
-    alt: 'Mini bolso rosa de Hello Kitty',
-    descripcion: 'Un favorito pequeñito para llevar lo esencial.',
+    fotos: [
+      'imagenes/BolsoHK.avif',
+      'imagenes/BolsoHK-1.avif',
+      'imagenes/BolsoHK-2.avif',
+      'imagenes/BolsoHK-3.avif',
+      'imagenes/BolsoHK-4.avif'
+    ],
+    alt: 'Bolso rosa de Hello Kitty',
+    descripcion: 'Un bolso con distintos detalles y vistas para descubrir.',
     destacado: true
   },
   {
-    id: 'bolso-clasico',
-    nombre: 'Bolso clásico con moñito',
-    categoria: 'Bolsos',
-    precio: 22900,
-    imagen: 'imagenes/BolsoHK-1.avif',
-    alt: 'Bolso con diseño de Hello Kitty',
-    descripcion: 'Un toque rosa para acompañar todos tus paseos.',
+    id: 'zapatillas',
+    nombre: 'Zapatillas Hello Kitty',
+    categoria: 'Calzado',
+    precio: 28900,
+    imagen: 'imagenes/Zapatillas Kitty.png',
+    fotos: [
+      'imagenes/Zapatillas Kitty.png',
+      'imagenes/Zapatillas Kitty2.png',
+      'imagenes/Zapatillas Kitty3.png'
+    ],
+    alt: 'Zapatillas blancas con detalles de Hello Kitty',
+    descripcion: 'Un diseño cómodo con moñitos y detalles de Hello Kitty.',
     destacado: true
   },
   {
-    id: 'bolso-tote',
-    nombre: 'Tote bag Kitty',
-    categoria: 'Bolsos',
-    precio: 16400,
-    imagen: 'imagenes/BolsoHK-2.avif',
-    alt: 'Bolso tote de Hello Kitty',
-    descripcion: 'Tu compañera para una salida de compras o estudio.'
+    id: 'gel-eye',
+    nombre: 'Gel Eye Kitty',
+    categoria: 'Belleza',
+    precio: 7900,
+    imagen: 'imagenes/Gel Eye Kitty.png',
+    alt: 'Set de parches de gel para ojos con diseños de Hello Kitty',
+    descripcion: 'Un ratito de cuidado con parches refrescantes para ojos.'
   },
   {
-    id: 'bolso-floral',
-    nombre: 'Bolso floral',
-    categoria: 'Bolsos',
-    precio: 19700,
-    imagen: 'imagenes/BolsoHK-3.avif',
-    alt: 'Bolso con ilustración floral de Hello Kitty',
-    descripcion: 'Flores, color y un guiño a tu personaje favorito.'
+    id: 'tazas-kitty',
+    nombre: 'Tazas Kitty',
+    categoria: 'Lifestyle',
+    precio: 15900,
+    imagen: 'imagenes/Tazas Kitty.png',
+    fotos: [
+      'imagenes/Tazas Kitty.png',
+      'imagenes/Tazas Kitty2.png',
+      'imagenes/Tazas Kitty3.png'
+    ],
+    alt: 'Tazas con forma de Hello Kitty en rosa y celeste',
+    descripcion: 'Tazas adorables para acompañar tus bebidas favoritas.'
   },
   {
     id: 'keychain',

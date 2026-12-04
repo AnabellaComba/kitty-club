@@ -19,7 +19,7 @@ También se puede publicar como sitio estático con GitHub Pages.
 | Varias páginas HTML semánticas con navegación | `index.html`, `catalogo.html`, `historia.html` y `contacto.html`; usan `header`, `nav`, `main`, `section`, `article` y `footer`, con enlaces entre páginas. |
 | CSS propio en archivo separado | `styles.css`, enlazado desde las cuatro páginas. |
 | Diseño adaptable | Flexbox y CSS Grid; media queries para escritorio, tablet y celular. |
-| Contenido dinámico desde objetos | `js/productos.js` contiene el arreglo de objetos; `js/catalogo.js` crea las tarjetas y los filtros. |
+| Contenido dinámico desde objetos | `js/productos.js` contiene el arreglo de objetos; `js/catalogo.js` crea las tarjetas, galerías de fotos y filtros. |
 | Interacción con el DOM y eventos | `js/carrusel.js`, `js/catalogo.js`, `js/carrito.js` y `js/contacto.js` responden a clics, filtros y envío del formulario. |
 | Guardado en el navegador | `js/carrito.js` guarda cantidades en `localStorage` y las restaura al volver. |
 | JavaScript separado y organizado | Datos, formato de precios, catálogo, carrusel, carrito y formulario están en módulos dentro de `js/`. |
@@ -28,7 +28,7 @@ También se puede publicar como sitio estático con GitHub Pages.
 ## Qué incluye
 
 - Un carrusel de once imágenes de bienvenida en Inicio, con botones anterior/siguiente, indicadores, pausa y rotación automática. Se detiene al enfocarlo y respeta la preferencia del sistema por reducir movimiento.
-- Un catálogo de doce productos cargados desde un arreglo de objetos y filtros por categoría.
+- Un catálogo de doce productos cargados desde un arreglo de objetos, filtros por categoría y galerías de fotos para el bolso, las zapatillas y las tazas.
 - Una bolsita de demostración compartida entre páginas, con cantidades, subtotal, total y guardado local. No realiza compras ni pagos.
 - Un formulario de contacto preparado con el endpoint de Formspree que ya tenía el proyecto. El envío necesita conexión a internet y no se verificó contra la cuenta de Formspree.
 - Imágenes locales en `imagenes/` y descripciones alternativas para las imágenes de contenido.
