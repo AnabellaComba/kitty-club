@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Escribinos para conversar sobre Kitty Club, sus accesorios o el proyecto.">
+  <meta name="theme-color" content="#fff9f4">
+  <title>Contacto | Kitty Club</title>
+  <link rel="icon" href="imagenes/Hello-Kitty-Logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="announcement"><span aria-hidden="true">✦</span> Un detalle bonito puede cambiarte el día <span aria-hidden="true">✦</span></div>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Kitty Club, inicio"><span class="brand-bow" aria-hidden="true">୨୧</span><span>kitty<span class="brand-accent">club</span></span></a>
+    <nav class="main-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a><a href="historia.html">Nuestra historia</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
+    <button class="cart-button" id="open-cart" type="button" aria-haspopup="dialog">Mi bolsita <span aria-hidden="true">♡</span><span class="cart-count" id="cart-count">0</span></button>
+  </div></header>
+  <main id="contenido">
+    <section class="page-intro container contact-intro" aria-labelledby="page-title"><p class="eyebrow">ESTAMOS DEL OTRO LADO ♡</p><h1 id="page-title">Decinos <em>hello.</em></h1><p>¿Tenés una consulta o querés contarnos cuál fue tu accesorio favorito? Nos encanta leerte.</p><span class="intro-doodle" aria-hidden="true">♡ ✿ ୨୧</span></section>
+    <section class="contact-layout container" aria-label="Formulario de contacto">
+      <aside class="contact-aside"><span class="contact-heart" aria-hidden="true">♡</span><p class="eyebrow">UNA NOTITA LINDA</p><h2>Tu mensaje puede empezar una <em>conversación.</em></h2><p>Completá el formulario y dejanos tus preguntas, ideas o sugerencias sobre Kitty Club.</p><div class="contact-aside-note"><span aria-hidden="true">✦</span> Gracias por pasar por nuestro rincón.</div></aside>
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/mqpeqgny" method="POST">
+        <div class="form-row"><div><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="¿Cómo te llamás?" maxlength="100" required></div><div><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" placeholder="vos@ejemplo.com" maxlength="254" required></div></div>
+        <label for="asunto">¿Sobre qué querés escribirnos?</label><select id="asunto" name="asunto"><option value="Consulta general">Consulta general</option><option value="Productos">Productos</option><option value="Sugerencia">Sugerencia</option><option value="Proyecto educativo">Proyecto educativo</option></select>
+        <label for="mensaje">Tu mensaje</label><textarea id="mensaje" name="mensaje" rows="6" placeholder="Te leemos…" maxlength="3000" required></textarea>
+        <input type="text" name="_gotcha" class="honeypot" tabindex="-1" aria-hidden="true" autocomplete="off">
+        <button class="button" type="submit">Enviar mensaje <span aria-hidden="true">↗</span></button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <p class="form-privacy">Tu correo solo se usa para responder esta consulta.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html"><span class="brand-bow" aria-hidden="true">୨୧</span><span>kitty<span class="brand-accent">club</span></span></a><p>Hecho para encontrar algo que te haga sonreír ♡</p><nav aria-label="Navegación del pie"><a href="catalogo.html">Catálogo</a><a href="historia.html">Historia</a><a href="contacto.html">Contacto</a></nav></div><p class="footer-note">Proyecto educativo sin afiliación a Sanrio. Los productos son ilustrativos y la bolsita no procesa compras.</p></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title"><div class="dialog-heading"><div><p class="eyebrow">TUS DETALLES FAVORITOS</p><h2 id="cart-title">Mi bolsita <em>♡</em></h2></div><button id="close-cart" class="icon-button" type="button" aria-label="Cerrar bolsita">×</button></div><p class="cart-note">Vista previa de tu selección. No se realizan compras.</p><ul id="cart-items" class="cart-items"></ul><div class="cart-summary"><span>Total estimado</span><strong id="cart-total">$ 0</strong></div><button type="button" id="clear-cart" class="button button-outline">Vaciar bolsita</button></dialog>
+</body>
+</html>
